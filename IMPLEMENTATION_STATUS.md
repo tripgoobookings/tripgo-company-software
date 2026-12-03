@@ -1,0 +1,11 @@
+# Status
+- [x] Uploaded original HTML preserved as index.html
+- [x] Admin role recognized as manager-level in legacy UI
+- [x] PWA manifest, icons, service worker
+- [x] GitHub Pages workflow
+- [x] Supabase legacy schema/RLS baseline
+- [x] Capacitor configuration and build script
+- [ ] Connect/push repository to GitHub
+- [ ] Review live Supabase schema/policies and back up before migration
+- [ ] Normalize legacy JSON payload and implement secure Staff access
+- [ ] Native platform builds/signing and device tests
